@@ -1,0 +1,27 @@
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    gap: 24px;
+}
+
+.card {
+    border: 2px rgb(221, 221, 221) solid;
+    border-radius: 10px;
+    display: flex;
+}
+
+figure {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.card-image {
+    width:  165px;
+    height: 165px;
+    object-fit: cover;
+    border-radius: 100%;
+    border: gray 2px solid;
+}
